@@ -32,14 +32,6 @@ daily_drivers: [Grafana, Docker, GitHub Actions, Next.js, Node.js, PostgreSQL]
 open_to: [remote, relocation]
 ```
 
-## ⚡ Highlights
-
-- 📉 **Cut deployment cycles by 40%** by automating CI/CD with GitHub Actions, Docker, Jenkins and AWS
-- 🚨 **Built a central alerting service** that ingests Grafana alert webhooks and device heartbeats, then routes notifications per site
-- 🧩 **Brought configuration as code** (Git, validation checks, manifest generator) to dashboards and device config across 100+ sites
-- 🏥 **Shipped a scheduling platform** serving 100k+ monthly active users at 99.9% uptime, with RBAC and encrypted data
-- 🔌 **Automated e-commerce integrations** between Shopify, Magento and ERP systems, including catalogue, price, order and returns sync
-
 ## 🛠️ Tech stack
 
 **DevOps & Cloud**
@@ -73,16 +65,6 @@ open_to: [remote, relocation]
   <img src="https://img.shields.io/badge/Patchworks%20iPaaS-1f2937?style=flat-square" alt="Patchworks iPaaS" />
   <img src="https://img.shields.io/badge/Webhooks-1f2937?style=flat-square" alt="Webhooks" />
 </p>
-
-## 🚀 Featured projects
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| 🐳 [**Inception**](https://github.com/AMGHAR-ELMAHDI/Inception) | A multi-service infrastructure running in Docker containers inside a virtual machine | Docker, Docker Compose |
-| 🏓 [**ft_transcendence**](https://github.com/AMGHAR-ELMAHDI/ft_transcendence) | Online Pong with remote players, live chat, authentication and user management | React, TypeScript, Django |
-| 🌐 [**Webserv**](https://github.com/AMGHAR-ELMAHDI/Webserv) | An HTTP web server inspired by Nginx, with its own configuration file format | C++98 |
-| 🎮 [**GameHub**](https://github.com/AMGHAR-ELMAHDI/GameHub) | A game discovery site with filters by genre, platform and release date ([live demo](https://game-hub-tawny-kappa.vercel.app/)) | React, Chakra UI |
-| 📱 [**Aora**](https://github.com/AMGHAR-ELMAHDI/Aora) | A mobile app for sharing real and AI-generated videos and photos | React Native, Expo, Tailwind CSS |
 
 ## 📊 GitHub activity
 
