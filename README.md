@@ -18,5 +18,3 @@ I've spent 4 years building web platforms, backend systems and integrations. Tod
 **Languages:** TypeScript · JavaScript · Python · PHP · SQL · Bash · C/C++
 
 **Integrations & Industrial:** Patchworks iPaaS · Shopify · Magento · Stripe · webhooks · Siemens Industrial Edge · TIA Portal Openness · Node-RED
-
-Languages: Arabic (native), English (fluent), French (professional)
