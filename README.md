@@ -19,9 +19,4 @@ I've spent 4 years building web platforms, backend systems and integrations. Tod
 
 **Integrations & Industrial:** Patchworks iPaaS · Shopify · Magento · Stripe · webhooks · Siemens Industrial Edge · TIA Portal Openness · Node-RED
 
-## Education
-
-- Software Engineering, 1337 Coding School (UM6P, 42 Network)
-- DUT Industrial Engineering & Maintenance, EST Safi
-
 Languages: Arabic (native), English (fluent), French (professional)
