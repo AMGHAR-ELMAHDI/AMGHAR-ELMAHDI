@@ -13,7 +13,6 @@
   <a href="https://www.elmahdi.tech"><img src="https://img.shields.io/badge/Website-elmahdi.tech-0ea5e9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website" /></a>
   <a href="https://www.linkedin.com/in/elmahdi-amghar/"><img src="https://img.shields.io/badge/LinkedIn-elmahdi--amghar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/Based%20in-Rabat%2C%20Morocco-c1272d?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Rabat, Morocco" />
-  <img src="https://img.shields.io/badge/Open%20to-Remote%20%26%20Relocation-22c55e?style=for-the-badge" alt="Open to remote and relocation" />
 </p>
 
 ---
@@ -29,7 +28,6 @@ based_in: Rabat, Morocco
 experience: 4 years
 focus: [observability, alerting, CI/CD, automation, integrations]
 daily_drivers: [Grafana, Docker, GitHub Actions, Next.js, Node.js, PostgreSQL]
-open_to: [remote, relocation]
 ```
 
 ## 🛠️ Tech stack
